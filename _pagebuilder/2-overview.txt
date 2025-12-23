@@ -394,6 +394,7 @@ There are several important keyboard short-cuts that can make your usage of xEdi
 * <code>-T:&lt;path&gt;</code> [Temporary Directory]
 * <code>-D:&lt;path&gt;</code> [Specify a Data Directory]
 * <code>-O:&lt;path&gt;</code> [Specify path for generated LOD files]
+* <code>-M:&lt;path&gt;</code> [Path to game's folder inside user's "My Games" folder]
 * <code>-I:&lt;path&gt;</code> [Game INI Files]
 * <code>-G:&lt;path&gt;</code> [Save Game Path]
 * <code>-P:&lt;path&gt;&lt;filename&gt;</code> [Custom Plugins.txt file]
